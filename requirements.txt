@@ -1,0 +1,9 @@
+opencv-python
+numpy
+requests
+SpeechRecognition
+Pillow
+google-generativeai
+gTTS
+pygame
+pyaudio

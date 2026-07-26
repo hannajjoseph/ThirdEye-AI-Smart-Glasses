@@ -11,7 +11,7 @@ import tempfile
 import os
 
 # ── Config ────────────────────────────────────────
-API_KEY = "YOUR_GEMINI_API_KEY"
+API_KEY = os.getenv("GEMINI_API_KEY")
 ESP32_URL = "http://10.211.121.142/capture"
 
 genai.configure(api_key=API_KEY)
